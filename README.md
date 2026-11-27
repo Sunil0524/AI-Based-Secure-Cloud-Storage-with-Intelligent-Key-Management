@@ -1,8 +1,6 @@
 # AI-Based Secure Cloud Storage with Intelligent Key Management
 
-> **SWE3004 – Software Design and Development Project**
-> 22MIS0326 – Nikam Sunil Rambhau | VIT, Fall Semester 2026-2027
-> Guide: Dr. Karthikeyan D
+
 
 ---
 
